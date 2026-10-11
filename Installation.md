@@ -2,14 +2,9 @@ wifi-man is currently just a bash script, so it can just be downloaded and made 
 
 --------------------------------------------------------------------------------------------------------------
 
-### Installation Steps:                                                                                                                                     
-Note:   These commands are run from the terminal
-- Download:                                                                                                                                                    
-You can download 2 wifi-man variants, the script, or compiled executable.                                                                    
-Script download: `wget https://github.com/chiefbigrubberduck/wifi-man/raw/main/wifi-man`                                                                     
-Exec download: `wget https://github.com/chiefbigrubberduck/wifi-man/raw/main/wifi-man.exec`                                                                       
-Note: wget will have to be installed                                                                                                                    
-- Make executable: `sudo chmod +x wifi-man` 
+### Installation:                                                                                                                                     
+- Download the latest version from the Releases page. Select wifi-man for the bash script, and wifi-man.exec for an executable.                                                                                                                
+- Make executable: `sudo chmod +x wifi-man(.exec if chosen)` 
 - Run: `./wifi-man(.exec if chosen)`
 - Note: The script or executable can always be renamed and run with that new name!                                                                    
 
