@@ -25,12 +25,11 @@ Options/Non-Interface requiring tasks (these go in the place of interface.):
 --listcc | Print all country codes that can be used with --ccsp - Useful for choosing what your country code should be.
 --phyinfo | Print PHY information - PHY is the layer before the interface, the physical piece, and depending on the driver (that's very important to note.), you can create mutiple interfaces (because they are virtual.). Printing the PHY information can be very helpful in telling you what the driver and card combined can actually do.
 --nlmon | Make NETLINK monitor interface - This is useful for observing internal card traffic - just run tcpdump with an nlmon (Netlink Monitor) interface
---lookup (Not working, under development) | Lookup MAC address manufacturer - Currently doesn't work because grep doesn't like large data-sets (10000-15000 chars) 
+--lookup | Lookup MAC address manufacturer - Run through a 10k list of MAC addresses and their respective companies.
 -----------------------------------------
 Run all Options/Non-Interface requiring tasks in place of a normal task, see usage below:
 Option usage: wifi-man <option> <NO INTERFACE!>
 -----------------------------------------
 ```
 
-An onboard manual page is underway, but this requires extra packaging, so this is the only more detailed use page for now.
 
