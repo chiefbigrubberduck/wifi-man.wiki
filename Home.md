@@ -3,8 +3,3 @@ Welcome to the wifi-man wiki! All extra info for understanding and using wifi-ma
 If you came here from the Get Started page in the readme, you should check out:
 * [Installation](https://github.com/chiefbigrubberduck/wifi-man/wiki/Installation)
 * [Use](https://github.com/chiefbigrubberduck/wifi-man/wiki/Use)
-* [Things to know](https://github.com/chiefbigrubberduck/wifi-man/wiki/Things-to-know)
-
-If you came here looking to learn something you didn't know that is in the requirements, check out:
-
-(working on that.)
