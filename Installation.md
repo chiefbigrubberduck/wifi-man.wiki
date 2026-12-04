@@ -1,7 +1,3 @@
-wifi-man is currently just a bash script, so it can just be downloaded and made executable. This makes it portable, and is the whole goal of the project, easily usable, and portable.
-
---------------------------------------------------------------------------------------------------------------
-
 ### Installation:                                                                                                                                     
 - Download the latest version from the Releases page.                                                                                                               
 - Make executable: `sudo chmod +x wifi-man` 
